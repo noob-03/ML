@@ -12,7 +12,7 @@ save_period: -1
 cache: true
 device: cpu
 workers: 8
-project: /home/claude/yolo/runs
+project: runs
 name: ft_full
 exist_ok: true
 pretrained: true
@@ -112,4 +112,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: tracktrack.yaml
-save_dir: /home/claude/yolo/runs/ft_full
+save_dir: runs/ft_full
